@@ -1,0 +1,13 @@
+# 测试输出
+_test_output/
+knowledge/
+*.zip
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
